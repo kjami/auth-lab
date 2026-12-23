@@ -1,0 +1,1 @@
+{"name":"@auth-lab/idp","private":true,"type":"module","dependencies":{"@auth-lab/shared":"workspace:*","hono":"^5.0.4","qrcode":"^1.5.4"},"devDependencies":{"@types/qrcode":"^1.5.6"}}

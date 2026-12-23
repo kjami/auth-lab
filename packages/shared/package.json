@@ -1,0 +1,1 @@
+{"name":"@auth-lab/shared","private":true,"type":"module","exports":{".":"./src/index.ts","./lab.css":"./src/lab.css"},"dependencies":{"@hono/node-server":"^2.1.13","hono":"^5.0.4"}}

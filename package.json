@@ -1,0 +1,19 @@
+{
+  "name": "auth-lab",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.7"
+  },
+  "scripts": {
+    "start": "pnpm --filter @auth-lab/client build && node scripts/run.ts",
+    "dev": "pnpm --filter @auth-lab/client build && node scripts/run.ts --watch",
+    "test": "node --test \"apps/*/test/*.test.ts\"",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5"
+  }
+}

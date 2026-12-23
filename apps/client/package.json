@@ -1,0 +1,23 @@
+{
+	"name": "@auth-lab/client",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"build": "vite build"
+	},
+	"dependencies": {
+		"@auth-lab/shared": "workspace:*",
+		"hono": "^5.0.4",
+		"jose": "^6.3.1",
+		"marked": "^18.4.2",
+		"mermaid": "^13.0.0",
+		"react": "^19.3.1",
+		"react-dom": "^19.3.1"
+	},
+	"devDependencies": {
+		"@types/react": "^19.3.4",
+		"@types/react-dom": "^19.3.0",
+		"@vitejs/plugin-react": "^6.3.1",
+		"vite": "^8.4.5"
+	}
+}

@@ -1,0 +1,4 @@
+{
+  "version": "0.0.1",
+  "configurations": [{ "name": "auth-lab", "runtimeExecutable": "pnpm", "runtimeArgs": ["start"], "port": 4001 }]
+}
